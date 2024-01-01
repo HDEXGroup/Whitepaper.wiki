@@ -83,7 +83,7 @@ HDEX is a decentralized exchange (DEX) without a central authority or intermedia
 
 # Two Token System
 
-![2TokenSystem](https://commons.wikimedia.org/wiki/File:HDTHUT.png)
+[https://commons.wikimedia.org/wiki/File:HDTHUT.png#/media/File:HDTHUT.png](2 Token system)
 
 # The HDEX Marketplace App/dApp
 
