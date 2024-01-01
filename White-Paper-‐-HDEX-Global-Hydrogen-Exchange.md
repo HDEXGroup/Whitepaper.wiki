@@ -4,7 +4,7 @@ Higher Purpose: To lead the global hydrogen economy by harmonizing financial sys
 
 # Core Values
 
-* Integrity:  We uphold the highest standards, protecting the hydrogen financial system and building trust.
+* Integrity: We uphold the highest standards, protecting the hydrogen financial system and building trust.
 
 * Transparency: We connect the corporate and investor communities, minimizing friction and complexity and creating seamless routes to capital.
 
@@ -80,6 +80,10 @@ HDEX is a decentralized exchange (DEX) without a central authority or intermedia
 * No Central Point of Failure: Since no central server or authority exists, HDEX is less susceptible to hacking attacks or system failures that could disrupt trading on traditional exchanges.
 
 * Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
+
+## Two Token System
+
+![](https://drive.google.com/file/d/1-R8FAvwZ1ycnmlmTPqpazljNVCaXUxCg/view?usp=drive_link)
 
 # The HDEX Marketplace App/dApp
 
