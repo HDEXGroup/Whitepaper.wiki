@@ -1,3 +1,4 @@
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/Ecoststem%20Floe.png)
 # Our Vision
 
 Higher Purpose: To lead the global hydrogen economy by harmonizing financial systems with sustainable energy solutions.
