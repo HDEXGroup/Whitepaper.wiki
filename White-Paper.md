@@ -66,7 +66,8 @@ The exchange can work with regulators to establish and adhere to industry standa
 # The HDEX Ecosystem
 
 HDEX is a decentralized exchange (DEX) without a central authority or intermediary. Key attributes include:
-Decentralized Nature: Unlike traditional exchanges, HDEX does not rely on a central authority to facilitate trade. Instead, it operates on a decentralized network of computers (nodes) that collectively maintain the exchange.
+
+* Decentralized Nature: Unlike traditional exchanges, HDEX does not rely on a central authority to facilitate trade. Instead, it operates on a decentralized network of computers (nodes) that collectively maintain the exchange.
 
 * Smart Contracts: HDEX uses smart contracts, which are self-executing contracts with the terms of the agreement directly written into code. Smart contracts automate and enforce trading rules, eliminating the need for a central party to oversee transactions. 
 
