@@ -81,6 +81,10 @@ HDEX is a decentralized exchange (DEX) without a central authority or intermedia
 
 * Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
 
+# Two Token System
+
+![](https://commons.wikimedia.org/wiki/File:HDTHUT.png)
+
 # The HDEX Marketplace App/dApp
 
 A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly interface for managing, storing, and trading tokens representing ownership of hydrogen assets or related financial instruments.
