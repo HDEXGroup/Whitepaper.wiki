@@ -16,10 +16,12 @@ Higher Purpose: To lead the global hydrogen economy by harmonizing financial sys
 
 * Excellence: We strive for the highest performance, innovation, and efficiency standards.
 
-# Core Tasks:
+# Core Tasks
 
 * Hydrogen Trading: Enable seamless trading of hydrogen worldwide, 24-7, 365, by providing a secure and efficient platform for buyers and sellers to exchange hydrogen-related assets.
+
 * Decentralized Empowerment: Implement a community-backed, transparent, and robust framework that empowers participants in the ecosystem to make decisions together.
+
 * Standardization and Compliance: Assess the effectiveness of compliance measures, identify areas for improvement of standards, and provide independent evaluation of adherence to regulatory requirements.
 
 HDEX is a community-driven project where each stakeholder is empowered to take an active role in the governance of the ecosystem. We envision a future where individuals and businesses thrive in the era of clean energy. We are dedicated to making this vision a reality by providing innovative, reliable, and technology services. HDEX operates from the UK, which offers exceptional access to global markets and is home to a robust community of well-established and innovative financial institutions.  
@@ -61,30 +63,45 @@ The existence of a formalized exchange may attract institutional investors, incr
 
 The exchange can work with regulators to establish and adhere to industry standards, ensuring environmental and safety regulations compliance.
 
-# The HDEX Ecosystem. 
+# The HDEX Ecosystem
 
 HDEX is a decentralized exchange (DEX) without a central authority or intermediary. Key attributes include:
 Decentralized Nature: Unlike traditional exchanges, HDEX does not rely on a central authority to facilitate trade. Instead, it operates on a decentralized network of computers (nodes) that collectively maintain the exchange.
-* Smart Contracts: HDEX uses smart contracts, which are self-executing contracts with the terms of the agreement directly written into code. Smart contracts automate and enforce trading rules, eliminating the need for a central party to oversee transactions. 
-* User-Controlled Wallets: Users have control over their wallets. Instead of depositing funds into a central exchange wallet, users connect their wallets directly to HDEX through a smartphone app.
-* Order Book and Matching Engine: HDEX uses an order book and a matching engine to facilitate trades. Users can place buy or sell orders directly through their App, and the smart contracts automatically match compatible orders.
-* Peer-to-Peer Trading: Trades occur directly between users. When a match is found, the smart contract executes the trade without an intermediary. This peer-to-peer nature enhances privacy and security.
-* No Central Point of Failure: Since no central server or authority exists, HDEX is less susceptible to hacking attacks or system failures that could disrupt trading on traditional exchanges.
-* Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
 
+* Smart Contracts: HDEX uses smart contracts, which are self-executing contracts with the terms of the agreement directly written into code. Smart contracts automate and enforce trading rules, eliminating the need for a central party to oversee transactions. 
+
+* User-Controlled Wallets: Users have control over their wallets. Instead of depositing funds into a central exchange wallet, users connect their wallets directly to HDEX through a smartphone app.
+
+* Order Book and Matching Engine: HDEX uses an order book and a matching engine to facilitate trades. Users can place buy or sell orders directly through their App, and the smart contracts automatically match compatible orders.
+
+* Peer-to-Peer Trading: Trades occur directly between users. When a match is found, the smart contract executes the trade without an intermediary. This peer-to-peer nature enhances privacy and security.
+
+* No Central Point of Failure: Since no central server or authority exists, HDEX is less susceptible to hacking attacks or system failures that could disrupt trading on traditional exchanges.
+
+* Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
 
 # The HDEX Marketplace App/dApp
 
 A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly interface for managing, storing, and trading tokens representing ownership of hydrogen assets or related financial instruments.
+
 * Token Wallets and Exchange: Users can create and manage wallets to hold their tokens securely. The App/dApp allows users to convert tokens into other tokens or fiat currencies, facilitating seamless conversion and withdrawal.
+
 * Hydrogen Trading Interface: The App/dApp offers an intuitive interface where users can buy, sell, or trade hydrogen. The types of transactions include:
+
 * Spot transactions: Where the buyer and seller agree to exchange a commodity for immediate delivery and payment. The commodity's price is determined by the current market conditions and is called the spot price. 
+
 * Forward transactions: Where the buyer and seller agree to exchange a commodity for delivery and payment at a specified future date. The commodity's price is fixed at the time of the agreement and is called the forward price. 
+
 * Futures transactions: Where the buyer and seller agree to exchange a standardized quantity and quality of a commodity for delivery and payment at a specified future date and location. The commodity's price is determined by the supply and demand in the futures market and is called the futures price. 
+
 * Options transactions: Where the buyer and seller agree to exchange the right, but not the obligation, to buy or sell a commodity at a specified price and date. The option's buyer pays the seller a premium for this right. The underlying commodity price, the strike price, the expiration date, and other factors determine the option's price. 
+
 * Token Staking: Where users lock their tokens in a smart contract to support the platform's operations and governance. In return, stakers receive rewards, such as additional tokens or a share of transaction fees, for actively participating in the decentralized ecosystem.
+
 * Loans: When users lend or borrow digital assets directly through smart contracts without a centralized authority. This decentralized lending system provides users flexibility, transparency, and access to liquidity for various financial activities within the HDEX Ecosystem.
+
 * Real-time Market Data: Users can access real-time market data, including hydrogen prices, trading volume, historical price charts, and order book depth. This information helps users make informed trading decisions.
+
 * Community Meeting Space: The HDEX Decentralized Autonomous Organization (DAO) will transparently conduct all business within the App/dApp to maximize user participation and involvement.
 
 ## Security Features
@@ -97,10 +114,15 @@ Compliance and Regulation: The App/dApp will comply with the necessary financial
 The HDEX smart contract-enabled logistics system will include the following features:
 
 * Automated Order Processing: Smart contracts will automatically execute and enforce terms related to purchase orders and sales agreements. This includes order creation, validation, and confirmation, reducing the need for manual intervention.
+
 * Transparent Tracking and Tracing: Utilizing blockchain technology, smart contracts will enable transparent and tamper-proof tracking of goods throughout the entire supply chain. Each step in the logistics process can be recorded on the blockchain.
+
 * Real-time Monitoring of Shipments:  IoT (Internet of Things) devices, such as sensors and GPS trackers, can be integrated with smart contracts to provide real-time data on the status and location of shipments. 
+
 * Automated Compliance:  By incorporating relevant rules and regulations into the contract code, verifying and authorizing shipments can be streamlined, reducing delays and errors.
+
 * Conditional Payments and Escrow:  Escrow services can also be implemented through smart contracts to ensure trust between parties.
+
 * Dispute Resolution:  The transparent and immutable nature of blockchain will provide a clear audit trail for dispute resolution.
 
 # Governance: Decentralized Autonomous Organization (DAO) Governance for the HDEX Ecosystem. 
@@ -112,29 +134,46 @@ The HDEX DAO is an integral governance mechanism of the HDEX Ecosystem, enabling
 ## Community Proposals and Voting: 
 
 * Overview: In our pursuit of establishing a fair and decentralized governance structure, we recognize the importance of preventing undue concentration of voting power and DAO manipulation.  To achieve unbiased democratic government, we will implement capped voting protocols.  This is a fundamental mechanism designed to promote inclusivity and fairness.  HDEX DAO's voting system operates on a decentralized governance model, allowing token holders to participate in decision-making for the protocol. People who own HUT are the DAO's members. The more tokens they own, the more voting power they have. Anyone with HUT tokens can submit a proposal. Proposals are suggestions for changes or actions within the DAO, like modifying smart contract parameters, introducing new features, or allocating funds. 
+
 * Voting System: Each HUT owner possesses the ability to recommend proposals to amend the DAO. Each proposal will clearly outline relevance, alignment with goals, and potential positive impact.  The DAO will also develop and publish standardized criteria for assessments, ensuring transparency and accessibility. The proposals will undergo a vetting process to ensure adherence and are subject to feasibility and legal review prior to submission to the community.  Once a proposal garners support from more than 10% of the total outstanding HUT, it will undergo formal voting. The DAO will notify all members ensuring clear Communication concerning ongoing and upcoming votes. The DAO will employ a tiered Voting System where smaller token holders enjoy 1:1 voting power while larger holders face diminishing returns by implementing a cubed voting to ensure diminishing voting power growth as token holdings increase. After a period of 14 days voting will be closed and a minimum quorum of 20% of the total outstanding HUT tokens is required for a valid quorum. The DAO will regularly conduct third-party audits to ensure strict compliance with capped voting rules. Prior to implementation, the DAO will conduct an audit by an independent expert review for a final feasibility and legal assessment.
+
 # Roadmap and Implementation
 The HDEX ecosystem will be implemented with the following milestones:
+
 * Market Research: Conduct a thorough market analysis to understand the demand for HDEX.
+
 * Business Plan Development: Create a comprehensive business plan that outlines goals, target market, revenue model, and operational strategies.
+
 * Capital Raise: Generate capital for technology development and operations.
+
 * Technology Development: Develop and implement the HDEX technology infrastructure.
+
 * Partnership Outreach: Establish partnerships with key stakeholders, including hydrogen producers, consumers, and technology providers.
+
 * Regulatory Compliance: Navigate and comply with regulatory requirements related to the trading and exchange of hydrogen.
+
 * Security and Risk Management: Implement robust security measures to protect the platform and user data.
+
 * User Onboarding and Education: Conduct outreach to customers and stakeholders and facilitate easy adoption.
+
 * Launch and Marketing: Launch the HDEX and initiate marketing campaigns to attract users and liquidity.
+
 # Treasury
 
 ## Function
+
 The HDEX Treasury serves as a crucial support structure for the HDEX Ecosystem by collecting funds intended to promote the growth and development of the network. The distribution of these monies may be proposed, approved, or vetoed by these DAO members.  The DAO will implement a transparent process for proposing and approving treasury allocations.
 
 ## Potential Applications of the Treasury
 
 Categories for fund allocation, aligning proposals with the overall vision of the DAO will include the following:
+
 * Ecosystem Enhancement: Community members can propose fund allocations to engineer new HDEX Ecosystem features. 
+
 * Hydrogen Certification: The hydrogen marketplace is currently unregulated, with differing production, quality, and safety standards. One of the initial goals of the HDEX DAO is to set standards to ensure predictability, sustainability, and reliability. 
+
 * Value-Driven Initiatives: In cases where a charity or non-profit resonates with the ethos and objectives of the HDEX Ecosystem, community members can champion the allocation of treasury funds to support these organizations. 
+
 * Community Empowerment: The HDEX Treasury's framework empowers community members with direct involvement in fund management and allocation. This not only fosters transparency and teamwork but also catalyzes innovation. Moreover, by supporting socio-environmental causes aligned with the community's principles, the treasury reinforces the HDEX Ecosystem's commitment to broader global values. 
 
 # Tokenomics
@@ -142,8 +181,11 @@ Categories for fund allocation, aligning proposals with the overall vision of th
 ## Tokens
 
 * Hydrodollar (HD): within the HDEX ecosystem, HD serves as the main currency. The value of the HD is backed with underlying collateral asset of 1 Kg of hydrogen and stabilized with Contracts for Difference (CfD). The design of the pegging mechanism allows for fluctuation, ensuring that the HD is linked to the same amount of hydrogen as a uniform standard of measure over time.
+
 * HDEX Utility Token (HUT): Complementary to the ecosystem's token the HD, HDEX also introduces a governance token, the HUT. The HUT pays the fees for HD transactions in the HDEX ecosystem. The smart contracts contain an automated exchange mechanism that ensures transaction fees denoted in HUT are automatically withdrawn from the corresponding HUT account and exchanged into the necessary amount of HUT. 
+
 * Contract for Difference (CfDs). CfDs are a widely used financial instrument worldwide in commodity and foreign exchange markets. They are also essential to stabilizing the HD’s value and, thus, vital to the entire HDEX ecosystem. CfDs stabilize the value of the underlying commodities and, therefore, the value of the HD via the reference currency in the HDEX ecosystem. CfDs will be entirely designed as smart contracts.  An independent audit will be conducted to ensure CfDs are verified and validated. 
+
 * Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter. Of  1,369,000,000,000 total tokens, 260,110,000,000 will be allocated to investors, 219,040,000,000 to the team, and 889,850,000,000 for the community (see table below):
 
 ## External Token Audit and Certification
@@ -173,6 +215,8 @@ This white paper is intended to be a technical overview. It is not intended to b
 
 # Contact Information
 
-For more information, contact Clayton Kingman at [ckingman@hydexgroup.com](mailto:ckingman@hydexgroup.com)  or Aaron Bazin at [abazin@hdexgroup.com](mailto:abazin@hdexgroup.com).About HDEX
+For more information, contact Clayton Kingman at [ckingman@hydexgroup.com](mailto:ckingman@hydexgroup.com)  or Aaron Bazin at [abazin@hdexgroup.com](mailto:abazin@hdexgroup.com).
+
+#About HDEX
 
 At HDEX, we are committed to advancing the possibilities within the evolving hydrogen market, offering a reliable platform for seamless trade and contributing to the sustainable future of energy. HDEX is a global company based in the United Kingdom.  For more information contact us at [info@hdexgroup.com](mailto:info@hdexgroup.com).
