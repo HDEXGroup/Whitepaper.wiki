@@ -217,6 +217,6 @@ This white paper is intended to be a technical overview. It is not intended to b
 
 For more information, contact Clayton Kingman at [ckingman@hydexgroup.com](mailto:ckingman@hydexgroup.com)  or Aaron Bazin at [abazin@hdexgroup.com](mailto:abazin@hdexgroup.com).
 
-#About HDEX
+# About HDEX
 
 At HDEX, we are committed to advancing the possibilities within the evolving hydrogen market, offering a reliable platform for seamless trade and contributing to the sustainable future of energy. HDEX is a global company based in the United Kingdom.  For more information contact us at [info@hdexgroup.com](mailto:info@hdexgroup.com).
