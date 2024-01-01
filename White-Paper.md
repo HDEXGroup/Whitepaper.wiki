@@ -109,7 +109,7 @@ A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly i
 The wallet app employs robust security measures to ensure the safety of users' assets. This includes two-factor authentication (2FA), biometric login (such as fingerprint or face recognition), and encryption of private keys.
 Compliance and Regulation: The App/dApp will comply with the necessary financial regulations and KYC/AML requirements, especially if it's handling the trading of financial instruments.
 
-## Smart Contract Enabled Logistics. 
+## Smart Contract Enabled Logistics
 
 The HDEX smart contract-enabled logistics system will include the following features:
 
@@ -125,9 +125,9 @@ The HDEX smart contract-enabled logistics system will include the following feat
 
 * Dispute Resolution:  The transparent and immutable nature of blockchain will provide a clear audit trail for dispute resolution.
 
-# Governance: Decentralized Autonomous Organization (DAO) Governance for the HDEX Ecosystem. 
+# Governance: 
 
-## Purpose
+## Decentralized Autonomous Organization (DAO) Governance for the HDEX Ecosystem
 
 The HDEX DAO is an integral governance mechanism of the HDEX Ecosystem, enabling stakeholders to vote on proposals concerning allocating funds from the HDEX Treasury. 
 
