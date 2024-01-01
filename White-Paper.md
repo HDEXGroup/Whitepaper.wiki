@@ -2,13 +2,18 @@
 
 Higher Purpose: To lead the global hydrogen economy by harmonizing financial systems with sustainable energy solutions.
 
-# Core Values:
+# Core Values
 
 * Integrity:  We uphold the highest standards, protecting the hydrogen financial system and building trust.
+
 * Transparency: We connect the corporate and investor communities, minimizing friction and complexity and creating seamless routes to capital.
+
 * Customer-Focus: We prioritize customer needs, delivering tailored solutions and exceptional service for lasting partnerships.
+
 * Respect: We cultivate respect, valuing diversity, and treating all stakeholders with dignity.
+
 * Teamwork: We thrive on collaboration, recognizing the collective strength of shared goals and mutual support.
+
 * Excellence: We strive for the highest performance, innovation, and efficiency standards.
 
 # Core Tasks:
