@@ -1,4 +1,3 @@
-![](https://github.com/HDEXGroup/Whitepaper/blob/main/Ecoststem%20Floe.png)
 # Our Vision
 
 Higher Purpose: To lead the global hydrogen economy by harmonizing financial systems with sustainable energy solutions.
@@ -82,9 +81,13 @@ HDEX is a decentralized exchange (DEX) without a central authority or intermedia
 
 * Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
 
-# Two Token System
+## Two Token System
 
-![2 Token System](https://commons.wikimedia.org/wiki/File:HDTHUT.png#/media/File:HDTHUT.png)
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/HDTHUT.png)
+
+## Ecosystem Flow
+
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/Ecoststem%20Floe.png)
 
 # The HDEX Marketplace App/dApp
 
@@ -109,6 +112,8 @@ A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly i
 * Real-time Market Data: Users can access real-time market data, including hydrogen prices, trading volume, historical price charts, and order book depth. This information helps users make informed trading decisions.
 
 * Community Meeting Space: The HDEX Decentralized Autonomous Organization (DAO) will transparently conduct all business within the App/dApp to maximize user participation and involvement.
+
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/aa.png)
 
 ## Security Features
 
@@ -144,6 +149,7 @@ The HDEX DAO is an integral governance mechanism of the HDEX Ecosystem, enabling
 * Voting System: Each HUT owner possesses the ability to recommend proposals to amend the DAO. Each proposal will clearly outline relevance, alignment with goals, and potential positive impact.  The DAO will also develop and publish standardized criteria for assessments, ensuring transparency and accessibility. The proposals will undergo a vetting process to ensure adherence and are subject to feasibility and legal review prior to submission to the community.  Once a proposal garners support from more than 10% of the total outstanding HUT, it will undergo formal voting. The DAO will notify all members ensuring clear Communication concerning ongoing and upcoming votes. The DAO will employ a tiered Voting System where smaller token holders enjoy 1:1 voting power while larger holders face diminishing returns by implementing a cubed voting to ensure diminishing voting power growth as token holdings increase. After a period of 14 days voting will be closed and a minimum quorum of 20% of the total outstanding HUT tokens is required for a valid quorum. The DAO will regularly conduct third-party audits to ensure strict compliance with capped voting rules. Prior to implementation, the DAO will conduct an audit by an independent expert review for a final feasibility and legal assessment.
 
 # Roadmap and Implementation
+
 The HDEX ecosystem will be implemented with the following milestones:
 
 * Market Research: Conduct a thorough market analysis to understand the demand for HDEX.
@@ -193,6 +199,8 @@ Categories for fund allocation, aligning proposals with the overall vision of th
 * Contract for Difference (CfDs). CfDs are a widely used financial instrument worldwide in commodity and foreign exchange markets. They are also essential to stabilizing the HD’s value and, thus, vital to the entire HDEX ecosystem. CfDs stabilize the value of the underlying commodities and, therefore, the value of the HD via the reference currency in the HDEX ecosystem. CfDs will be entirely designed as smart contracts.  An independent audit will be conducted to ensure CfDs are verified and validated. 
 
 * Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter. Of  1,369,000,000,000 total tokens, 260,110,000,000 will be allocated to investors, 219,040,000,000 to the team, and 889,850,000,000 for the community (see table below):
+
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/Token%20Allo.png)
 
 ## External Token Audit and Certification
 
