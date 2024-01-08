@@ -233,4 +233,4 @@ For more information, contact Clayton Kingman at [ckingman@hydexgroup.com](mailt
 
 # About HDEX
 
-At HDEX, we are committed to advancing the possibilities within the evolving hydrogen market, offering a reliable platform for seamless trade and contributing to the sustainable future of energy. HDEX is a global company based in the United Kingdom.  For more information contact us at [info@hdexgroup.com](mailto:info@hdexgroup.com).
+At HDEX, we are committed to advancing the possibilities within the evolving hydrogen market, offering a reliable platform for seamless trade and contributing to the sustainable future of energy. HDEX is a global company based in the United Kingdom.  For more information contact us at [info@hdexgroup.com](mailto:info@hdexgroup.com) or visit [https://www.hdexgroup.com/]
