@@ -198,7 +198,7 @@ Categories for fund allocation, aligning proposals with the overall vision of th
 
 * Contract for Difference (CfDs). CfDs are a widely used financial instrument worldwide in commodity and foreign exchange markets. They are also essential to stabilizing the HD’s value and, thus, vital to the entire HDEX ecosystem. CfDs stabilize the value of the underlying commodities and, therefore, the value of the HD via the reference currency in the HDEX ecosystem. CfDs will be entirely designed as smart contracts.  An independent audit will be conducted to ensure CfDs are verified and validated. 
 
-* Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter. Of  1,369,000,000,000 total tokens, 260,110,000,000 will be allocated to investors, 219,040,000,000 to the team, and 889,850,000,000 for the community (see table below):
+* Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter (see table below):
 
 ![](https://github.com/HDEXGroup/Whitepaper/blob/main/4444.jpg)
 
