@@ -200,7 +200,7 @@ Categories for fund allocation, aligning proposals with the overall vision of th
 
 * Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter (see table below):
 
-![](https://github.com/HDEXGroup/Whitepaper/blob/main/4444.jpg)
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/aaaaaaa.jpg)
 
 ## External Token Audit and Certification
 
