@@ -28,7 +28,7 @@ HDEX is a community-driven project where each stakeholder is empowered to take a
 
 # Abstract
 
-Explore the transformative potential of HDEX, a leader in reshaping the global hydrogen economy. Grounded in values, HDEX envisions a future where sustainable energy solutions are seamlessly integrated with financial systems. The HDEX ecosystem introduces a practical two-token system featuring the Hydrodollar (HD) and the transactional HDEX  Token (HDEX). This platform prioritizes user experience, making hydrogen trading accessible and straightforward. Underlying the technology is a decentralized governance model through a DAO, empowering stakeholders to influence the HDEX ecosystem's direction. HDEX's roadmap outlines strategic steps, including market research, business plan development, technology implementation, and regulatory compliance. The value proposition is solid: improved market efficiency, standardization, global connectivity, risk mitigation, investor confidence, and regulatory compliance. Join HDEX on a journey towards a more sustainable and connected future in hydrogen trading.
+Explore the transformative potential of HDEX, a leader in reshaping the global hydrogen economy. Grounded in values, HDEX envisions a future where sustainable energy solutions are seamlessly integrated with financial systems. The HDEX ecosystem introduces a practical two-token system featuring the Hydrodollar (HD) and the transactional HDEX  Token (HDEX). This platform prioritizes user experience, making hydrogen trading accessible and straightforward. The underlying technology empowers stakeholders to influence the HDEX ecosystem's direction. HDEX's roadmap outlines strategic steps, including market research, business plan development, technology implementation, and regulatory compliance. The value proposition is solid: improved market efficiency, standardization, global connectivity, risk mitigation, investor confidence, and regulatory compliance. Join HDEX on a journey towards a more sustainable and connected future in hydrogen trading.
 
 # Market Analysis
 
@@ -63,24 +63,6 @@ The existence of a formalized exchange may attract institutional investors, incr
 
 The exchange can work with regulators to establish and adhere to industry standards, ensuring environmental and safety regulations compliance.
 
-# The HDEX Ecosystem
-
-HDEX is a decentralized exchange (DEX) without a central authority or intermediary. Key attributes include:
-
-* Decentralized Nature: Unlike traditional exchanges, HDEX does not rely on a central authority to facilitate trade. Instead, it operates on a decentralized network of computers (nodes) that collectively maintain the exchange.
-
-* Smart Contracts: HDEX uses smart contracts, which are self-executing contracts with the terms of the agreement directly written into code. Smart contracts automate and enforce trading rules, eliminating the need for a central party to oversee transactions. 
-
-* User-Controlled Wallets: Users have control over their wallets. Instead of depositing funds into a central exchange wallet, users connect their wallets directly to HDEX through a smartphone app.
-
-* Order Book and Matching Engine: HDEX uses an order book and a matching engine to facilitate trades. Users can place buy or sell orders directly through their App, and the smart contracts automatically match compatible orders.
-
-* Peer-to-Peer Trading: Trades occur directly between users. When a match is found, the smart contract executes the trade without an intermediary. This peer-to-peer nature enhances privacy and security.
-
-* No Central Point of Failure: Since no central server or authority exists, HDEX is less susceptible to hacking attacks or system failures that could disrupt trading on traditional exchanges.
-
-* Asset Ownership: Users retain ownership of their assets throughout the trading process. The decentralized nature of DEXs ensures that users have complete control of their private keys and funds.
-
 ## Two Token System
 
 ![](https://github.com/HDEXGroup/Whitepaper/blob/main/Picture1.jpg)
@@ -105,9 +87,9 @@ A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly i
 
 * Options transactions: Where the buyer and seller agree to exchange the right, but not the obligation, to buy or sell a commodity at a specified price and date. The option's buyer pays the seller a premium for this right. The underlying commodity price, the strike price, the expiration date, and other factors determine the option's price. 
 
-* Token Staking: Where users lock their tokens in a smart contract to support the platform's operations and governance. In return, stakers receive rewards, such as additional tokens or a share of transaction fees, for actively participating in the decentralized ecosystem.
+* Token Staking: Where users lock their tokens in a smart contract to support the platform's operations and governance. In return, stakers receive rewards, such as additional tokens or a share of transaction fees, for actively participating in the ecosystem.
 
-* Loans: When users lend or borrow digital assets directly through smart contracts without a centralized authority. This decentralized lending system provides users flexibility, transparency, and access to liquidity for various financial activities within the HDEX Ecosystem.
+* Loans: When users lend or borrow digital assets directly through smart contracts without a centralized authority. This lending system provides users flexibility, transparency, and access to liquidity for various financial activities within the HDEX Ecosystem.
 
 * Real-time Market Data: Users can access real-time market data, including hydrogen prices, trading volume, historical price charts, and order book depth. This information helps users make informed trading decisions.
 
