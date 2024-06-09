@@ -18,7 +18,7 @@ Higher Purpose: To lead the global hydrogen economy by harmonizing financial sys
 
 # Core Tasks
 
-* Hydrogen Trading: Enable seamless trading of hydrogen worldwide, 24-7, 365, by providing a secure and efficient platform for buyers and sellers to exchange hydrogen-related assets.
+* Hydrogen Trading: Enable seamless trading of hydrogen worldwide, 24-7, 365, by providing a secure and efficient platform for buyers and sellers as a marketplace for hydrogen-related assets.
 
 * Decentralized Empowerment: Implement a community-backed, transparent, and robust framework that empowers participants in the ecosystem to make decisions together.
 
@@ -40,28 +40,27 @@ The current hydrogen trading system faces several challenges. One major issue is
 
 # Value Proposition
 
-HDEX provides an efficient marketplace for buying and selling hydrogen. Establishing the world's first hydrogen exchange is crucial to creating a mature and well-functioning hydrogen market, fostering collaboration between industry stakeholders, and contributing to the global transition to a sustainable and low-carbon energy future. The HDEX is poised to disrupt traditional energy paradigms in the following ways:
+HDEX provides an efficient marketplace for buying and selling hydrogen. Establishing the world's first hydrogen marketplace is crucial to creating a mature and well-functioning hydrogen market, fostering collaboration between industry stakeholders, and contributing to the global transition to a sustainable and low-carbon energy future. The HDEX is poised to disrupt traditional energy paradigms in the following ways:
 
 ## Market Efficiency
 
-The exchange facilitates transparent and efficient price discovery, enabling fair market competition and reducing information asymmetry.
-Standardization: The exchange can establish standardized contracts, certification processes, and quality standards for hydrogen, streamlining transactions and ensuring consistency in product specifications.
+The marketplace facilitates transparent and efficient price discovery, enabling fair market competition and reducing information asymmetry. The marketplace can establish standardized contracts, certification processes, and quality standards for hydrogen, streamlining transactions and ensuring consistency in product specifications.
 
 ## Global Reach
 
-The exchange encourages international trade by connecting buyers and sellers globally, fostering a more interconnected and resilient hydrogen market.
+The marketplace encourages international trade by connecting buyers and sellers globally, fostering a more interconnected and resilient hydrogen market.
 
 ## Risk Mitigation
 
-Through standardized contracts and risk management tools, the exchange helps mitigate risks associated with price volatility, supply chain disruptions, and regulatory uncertainties.
+Through standardized contracts and risk management tools, the marketplace helps mitigate risks associated with price volatility, supply chain disruptions, and regulatory uncertainties.
 
 ## Investor Confidence
 
-The existence of a formalized exchange may attract institutional investors, increasing overall confidence in the hydrogen market and stimulating investment in hydrogen-related projects.
+The existence of a formalized marketplace may attract institutional investors, increasing overall confidence in the hydrogen market and stimulating investment in hydrogen-related projects.
 
 ## Regulatory Compliance
 
-The exchange can work with regulators to establish and adhere to industry standards, ensuring environmental and safety regulations compliance.
+The marketplace can work with regulators to establish and adhere to industry standards, ensuring environmental and safety regulations compliance.
 
 ## Two Token System
 
@@ -75,7 +74,7 @@ The exchange can work with regulators to establish and adhere to industry standa
 
 A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly interface for managing, storing, and trading tokens representing ownership of hydrogen assets or related financial instruments.
 
-* Token Wallets and Exchange: Users can create and manage wallets to hold their tokens securely. The App/dApp allows users to convert tokens into other tokens or fiat currencies, facilitating seamless conversion and withdrawal.
+* Token Wallets and Marketplace: Users can create and manage wallets to hold their tokens securely. The App/dApp allows users to convert tokens into other tokens or fiat currencies, facilitating seamless conversion and withdrawal.
 
 * Hydrogen Trading Interface: The App/dApp offers an intuitive interface where users can buy, sell, or trade hydrogen. The types of transactions include:
 
@@ -144,7 +143,7 @@ The HDEX ecosystem will be implemented with the following milestones:
 
 * Partnership Outreach: Establish partnerships with key stakeholders, including hydrogen producers, consumers, and technology providers.
 
-* Regulatory Compliance: Navigate and comply with regulatory requirements related to the trading and exchange of hydrogen.
+* Regulatory Compliance: Navigate and comply with regulatory requirements related to the trading as a hydrogen marketplace.
 
 * Security and Risk Management: Implement robust security measures to protect the platform and user data.
 
