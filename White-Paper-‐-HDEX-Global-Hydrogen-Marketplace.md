@@ -18,12 +18,6 @@ Higher Purpose: To lead the global hydrogen economy by harmonizing financial sys
 
 # Core Tasks
 
-* Hydrogen Trading: Enable seamless trading of hydrogen worldwide, 24-7, 365, by providing a secure and efficient platform for buyers and sellers as a marketplace for hydrogen-related assets.
-
-* Decentralized Empowerment: Implement a community-backed, transparent, and robust framework that empowers participants in the ecosystem to make decisions together.
-
-* Standardization and Compliance: Assess the effectiveness of compliance measures, identify areas for improvement of standards, and provide independent evaluation of adherence to regulatory requirements.
-
 HDEX are hydrogen market-makers, creating the world’s first democratised and decentralised hydrogen marketplace, with a standardised global trading, investment and matchmaking platform on a secure blockchain. We are accelerating hydrogen adoption with an end-to-end hydrogen ecosystem for all stakeholders. 
 
 # Abstract
@@ -46,7 +40,7 @@ HDEX provides an efficient marketplace for buying and selling hydrogen. Establis
 
 # Sustainable Development 
 
-HDEX stands at the forefront of sustainable development, championing the United Nations Sustainable Development Goals (SDGs) with unwavering commitment and innovative strategies. Our pioneering role in the hydrogen economy is more than an investment; its a testament to our dedication to a greener future. Through the HDEX ecosystem, we are not just participants but key drivers in a transformative global movement.
+HDEX stands at the forefront of sustainable development, championing the United Nation's Sustainable Development Goals (SDGs) with unwavering commitment and innovative strategies. Our pioneering role in the hydrogen economy is more than an investment; its a testament to our dedication to a greener future. Through the HDEX ecosystem, we are not just participants but key drivers in a transformative global movement.
 
 ## Market Efficiency
 
