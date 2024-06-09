@@ -24,7 +24,7 @@ Higher Purpose: To lead the global hydrogen economy by harmonizing financial sys
 
 * Standardization and Compliance: Assess the effectiveness of compliance measures, identify areas for improvement of standards, and provide independent evaluation of adherence to regulatory requirements.
 
-HDEX is a community-driven project where each stakeholder is empowered to take an active role in the governance of the ecosystem. We envision a future where individuals and businesses thrive in the era of clean energy. We are dedicated to making this vision a reality by providing innovative, reliable, and technology services. HDEX operates from the UK, which offers exceptional access to global markets and is home to a robust community of well-established and innovative financial institutions.  
+HDEX are hydrogen market-makers, creating the world’s first democratised and decentralised hydrogen marketplace, with a standardised global trading, investment and matchmaking platform on a secure blockchain. We are accelerating hydrogen adoption with an end-to-end hydrogen ecosystem for all stakeholders. 
 
 # Abstract
 
@@ -36,11 +36,17 @@ The global hydrogen market is witnessing significant growth, primarily driven by
 
 # The Challenges
 
-The current hydrogen trading system faces several challenges. One major issue is the lack of a standardized global market for hydrogen, which hinders efficient trading. Variability in hydrogen purity standards and certification processes makes cross-border transactions complex. Additionally, the absence of uniform pricing mechanisms and market transparency poses challenges for buyers and sellers. As hydrogen is often produced near its point of use, creating a cost-effective and environmentally sustainable supply chain is challenging. Furthermore, regulatory frameworks and hydrogen trading policies differ across jurisdictions, impacting market harmonization.
+The current hydrogen trading system faces several challenges. The hydrogen industry faces challenges due to the absence of a standardised global marketplace that can harmonize capital, technology, initiatives, opportunities, and market data. This lack of standardisation especially affects; Quality standards, Certification processes, Pricing mechanisms, and Regulatory frameworks in the hydrogen trade.
+
+Consequently market participants encounter difficulties in ensuring consistent product quality, securing reliable certification, and navigating disparate pricing structures and regulatory requirements. 
 
 # Value Proposition
 
-HDEX provides an efficient marketplace for buying and selling hydrogen. Establishing the world's first hydrogen marketplace is crucial to creating a mature and well-functioning hydrogen market, fostering collaboration between industry stakeholders, and contributing to the global transition to a sustainable and low-carbon energy future. The HDEX is poised to disrupt traditional energy paradigms in the following ways:
+HDEX provides an efficient marketplace for buying and selling hydrogen. Establishing the world's first hydrogen marketplace is crucial to creating a mature and well-functioning hydrogen market, fostering collaboration between industry stakeholders, and contributing to the global transition to a sustainable and low-carbon energy future. Addressing the challenges in the hydrogen industry requires a standardised global marketplace to connect hydrogen stakeholders. HDEX facilitates the harmonisation of trade, capital, technology, initiatives, opportunities, and market data. HDEX is creating a cohesive and efficient global hydrogen marketplace that provides standardisation and enhances quality, reliability, and economic viability, by establishing consistent standards and practices. HDEX aims to drive the growth and adoption of hydrogen as the primary energy source, ensuring a sustainable and prosperous future.The HDEX is poised to disrupt traditional energy paradigms in the following ways:
+
+# Sustainable Development 
+
+HDEX stands at the forefront of sustainable development, championing the United Nations Sustainable Development Goals (SDGs) with unwavering commitment and innovative strategies. Our pioneering role in the hydrogen economy is more than an investment; its a testament to our dedication to a greener future. Through the HDEX ecosystem, we are not just participants but key drivers in a transformative global movement.
 
 ## Market Efficiency
 
@@ -71,6 +77,18 @@ The marketplace can work with regulators to establish and adhere to industry sta
 ![](https://github.com/HDEXGroup/Whitepaper/blob/main/1.jpg)
 
 # The HDEX Marketplace App/dApp
+
+HDEX is a global hydrogen marketplace and exchange transforming global trade and investment in hydrogen and hydrogen-based assets. HDEX connects hydrogen businesses with extensive networks, providing essential access to capital, opportunities, and partnerships that foster growth and innovation. HDEX market-making platform features;
+
+* Exchange Platform: A state-of-the-art trading platform that facilitates seamless transactions of hydrogen and related assets.
+Transparent Market Pricing: Real-time pricing information to ensure fair and transparent trading.
+
+* Advanced Matching Engine: An efficient and reliable engine that matches buyers and sellers with precision.
+Smart Contracts: Streamlined trading processes through automated, secure, and transparent smart contracts.
+
+* Hydrogen Hub: A dedicated space offering the latest insights, trends, and developments in the hydrogen industry.
+
+* HydroGenius: An intelligence platform delivering cutting-edge information, analysis, and data to keep stakeholders informed and ahead of the curve.
 
 A wallet App/dApp for trading a hydrogen-backed token would be a user-friendly interface for managing, storing, and trading tokens representing ownership of hydrogen assets or related financial instruments.
 
