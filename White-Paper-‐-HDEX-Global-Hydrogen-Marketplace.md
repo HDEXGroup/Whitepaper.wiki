@@ -84,7 +84,7 @@ The marketplace can work with regulators to establish and adhere to industry sta
 
 ## Ecosystem Flow
 
-![](https://github.com/HDEXGroup/Whitepaper/blob/main/2.jpg)
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/p.jpg)
 
 # The HDEX Marketplace App/dApp
 
