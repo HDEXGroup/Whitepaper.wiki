@@ -84,7 +84,7 @@ The marketplace can work with regulators to establish and adhere to industry sta
 
 ## Ecosystem Flow
 
-![](https://github.com/HDEXGroup/Whitepaper/blob/main/p.jpg)
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/2b.jpg)
 
 # The HDEX Marketplace App/dApp
 
@@ -209,7 +209,7 @@ Categories for fund allocation, aligning proposals with the overall vision of th
 
 * Allocation and Funding: The community DAO will decide the community tokens allocation in the future for staking and user rewards, as required.  Team and investor token will be vested for 24 months and then released 10% each month thereafter (see table below):
 
-![](https://github.com/HDEXGroup/Whitepaper/blob/main/3.jpg)
+![](https://github.com/HDEXGroup/Whitepaper/blob/main/2a.jpg)
 
 ## External Token Audit and Certification
 
